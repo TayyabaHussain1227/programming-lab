@@ -1,2 +1,4 @@
 # Programming-_Lab
-A complete collection  of programming lab assignments, coding exercises, and weekly lab tasks throughout the semester, supervised by Engr.Muhammad Awais
+-**Student:** Tayyaba Hussain (`TayyabaHussain1227`)
+-**Course instructor:** Engr.Muhammad Awais
+-**Labs Included:**`Lan01`and`Lan02`(including verified Task 4)
